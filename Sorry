@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Message</title>
+</head>
+<body style="display:flex;justify-content:center;align-items:center;height:100vh;font-family:Arial,sans-serif;">
+    <h1>I am sorry.</h1>
+</body>
+</html>
